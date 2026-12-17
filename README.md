@@ -14,7 +14,10 @@ and what to confirm with you before anything changes on your site.
 | `wingify-variation-code` | Write variation and experience code that works on late-loading pages and single-page apps |
 | `wingify-metrics` | Choose, create and attach metrics; custom events; primary and guardrail metrics |
 | `wingify-campaign-launch` | Preview, QA mode, start, pause, schedule, roll out a winner |
-| `wingify-campaign-results` | Reports, significance, sample size, heatmaps and session recordings |
+| `wingify-campaign-results` | Reports, significance, sample size |
+| `wingify-heatmaps` | Click heatmaps for a page or a campaign's variations: dead, rage and error clicks |
+| `wingify-session-recordings` | Session recordings: journeys, drop-offs, friction, converters against non-converters |
+| `wingify-third-party-connectors` | Tools you connected in Wingify, above all Google Analytics 4 reports, funnels and realtime |
 | `wingify-feature-flags` | Feature flags, rules, environments and rollouts |
 
 ## Requirements
@@ -24,6 +27,9 @@ and what to confirm with you before anything changes on your site.
   connected with your Wingify login. What the assistant can do depends on
   your role in Wingify: browsing needs Browse, creating campaigns needs Design,
   starting or pausing them needs Publish.
+- For third-party connectors such as Google Analytics: the Wingz Advanced plan,
+  "Connectors in MCP" switched on by an admin in Settings → Wingz, and the
+  connector connected in Wingify.
 
 ## Layout
 

@@ -79,24 +79,14 @@ traffic, or fewer variations.
 
 ## Why: heatmaps and recordings
 
-Use these when the user asks why, or what visitors did.
+When the user asks why a variation won or lost, or what visitors did, use the
+wingify-heatmaps and wingify-session-recordings skills.
 
-`get_heatmap_clicks_tool`
-- For a campaign: pass `campaign_id`, and `variation_id` for one variation.
-- For a page outside a campaign: pass `url` with both `start_time` and
-  `end_time`. With no dates from the user, use the last 30 days.
-
-`get_recording_data_tool`
-- For a campaign: `campaign_id`, plus `variation_id` whenever the user names a
-  variation or the control.
-- Without a campaign: describe the audience in `segment_description`.
-- More results: repeat the identical call with `offset` set to the next
-  offset given in the response.
-
-**Variation numbers differ between tools.** In these two tools the control is
-0 and variation N is N. In the report, in `update_campaign_config` and in
-`rollout_campaign_variation_tool`, use the IDs the report shows (the control
-is 1). Do not carry an ID from one group to the other.
+**Variation numbers differ between tools.** In the heatmap and recording tools
+the control is 0 and variation N is N. In the report, in
+`update_campaign_config` and in `rollout_campaign_variation_tool`, use the IDs
+the report shows (the control is 1). Do not carry an ID from one group to the
+other.
 
 Recordings and heatmaps are a sample. Present what they show as observations
 that support or question the numbers, not as proof.

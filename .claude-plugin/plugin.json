@@ -1,0 +1,10 @@
+{
+  "name": "wingify",
+  "displayName": "Wingify",
+  "version": "0.1.0",
+  "description": "Skills for the Wingify connector: create A/B tests and personalization campaigns, write variation code that works on modern sites, set metrics, launch safely, read results and manage feature flags.",
+  "author": {
+    "name": "Wingify"
+  },
+  "keywords": ["experimentation", "ab-testing", "personalization", "feature-flags", "cro"]
+}

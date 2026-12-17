@@ -37,11 +37,15 @@ may appear with a prefix; match on the name.
    guess a metric ID. If nothing fits, create one: see the wingify-metrics
    skill.
 4. **Write the variation code.** Follow the wingify-variation-code skill. One
-   code string per variation, never one for the control.
+   code string per variation, never one for the control. If you can drive a
+   browser, open the page first to learn its fonts, colours, buttons and real
+   elements, so the variation matches the site's design (see "Open the page
+   first if you have a browser" in that skill).
 5. **Create the campaign** (details below).
 6. **Show the result.** Give the campaign link from the response, then get a
    preview link per variation with `get_campaign_preview_urls_tool` and ask the
-   user to open them in a browser. Previews only render in a real browser.
+   user to open them in a browser. Previews only render in a real browser; if
+   you have one, check each preview yourself first.
 7. **Launch only when asked.** QA mode, start, pause and schedule are in the
    wingify-campaign-launch skill. Do not start a test the user has not asked
    to start.

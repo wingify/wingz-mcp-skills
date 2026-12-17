@@ -17,6 +17,39 @@ personalization experiences.
   JavaScript in one block and all CSS in one block.
 - Send no code for the control. It is the unchanged page.
 
+## Open the page first if you have a browser
+
+If you can drive a real browser (a browser tool, or a coding agent that can run
+a headless browser), open the page under test before you write anything. A
+plain fetch of the HTML is not enough on most modern sites, because the content
+and styles are built by scripts after load. Look at the page at desktop and at
+a phone width, and collect:
+
+- **The design system.** Read the computed styles of the main call-to-action
+  button, links, headings and body text: font family, sizes and weights,
+  colours, border radius, spacing and shadows. New or changed elements must use
+  these values, so the variation looks like part of the site, not like a test.
+- **Components to reuse.** When you add a button, badge or banner, copy the
+  classes of an existing one on the page instead of inventing styles.
+- **The real elements.** Find the element the user means and choose its
+  selector by the rules below. Check that it matches exactly one element, or
+  every element you intend, and that it exists on the other pages in the
+  campaign.
+- **How the page behaves.** Whether content arrives late, whether it is a
+  single-page app, and what changes at the phone width.
+
+Only look. Do not log in, submit forms, add to cart or buy anything, and do not
+change anything on the site. If the page needs a login or shows a consent
+banner you would have to accept, ask the user instead of getting around it.
+
+After the campaign exists, open each variation's preview link from
+`get_campaign_preview_urls_tool` in the same browser, check the change at both
+widths, and fix the code before you hand it over. Still give the user the
+preview links to check themselves.
+
+Without a browser, use what you can read (a fetch tool, or HTML or screenshots
+the user shares), and say which design values are your assumption.
+
 ## Know the page before you write
 
 A selector you have not seen on the page is a guess. If you can read the page

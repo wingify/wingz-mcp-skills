@@ -35,7 +35,8 @@ may appear with a prefix; match on the name.
    campaign's. Show it to the user when the request left real choices open.
 3. Pick the metric: `get_data360_entities`, match by name, use `id`. Create
    one if nothing fits (wingify-metrics skill).
-4. Write each experience's code (wingify-variation-code skill).
+4. Write each experience's code (wingify-variation-code skill). If you can
+   drive a browser, open the page first to match its design.
 5. Call `create_personalization_campaign` with everything in one call:
 
    ```json

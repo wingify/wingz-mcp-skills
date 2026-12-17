@@ -47,3 +47,8 @@ with Claude and ChatGPT.
 The skills tell the assistant to create campaigns as drafts, and to ask you
 before it starts, pauses, rolls out, deletes or changes anything that visitors
 see. Nothing in this repository runs code on your site or holds credentials.
+
+## License
+
+Apache License 2.0. See [LICENSE](LICENSE). The license does not grant use of
+the Wingify name or trademarks.

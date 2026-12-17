@@ -77,6 +77,13 @@ each side with the same dates, goal and limit.
 - Recordings explain the numbers; they do not prove a winner. Pair a finding with
   the report when you talk about results.
 
+## Visitor privacy
+
+Recordings show real people using the user's website. Report patterns across
+sessions, not individuals. Do not try to work out who a visitor is, and do not
+repeat names, emails, addresses or other personal details that appear in a
+recording; describe them generically ("the visitor entered an email").
+
 ## Writing it up
 
 - Lead with the two or three patterns that matter most: those blocking the goal

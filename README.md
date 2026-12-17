@@ -42,6 +42,27 @@ skills/<name>/SKILL.md       one folder per skill
 Each `SKILL.md` follows the open Agent Skills format, so the same folder works
 with Claude and ChatGPT.
 
+## Session recordings, heatmaps and visitor privacy
+
+The heatmap and session recording skills only read data that Wingify has
+already collected on your own website. The plugin does not start a recording,
+change what is recorded, or record anyone; recording happens only where a
+Wingify account owner has added Wingify to their site and turned recordings on.
+
+Visitors to that site must be told. As the site owner you are responsible for
+telling visitors, in your privacy policy and cookie or consent banner, that
+their visits may be recorded and analysed, and for getting consent where the
+law requires it. Wingify can run only after a visitor consents:
+[Cookie consent and Wingify](https://help.wingify.com/hc/en-us/articles/58793866121881-Cookie-Consent-and-Wingify-s-Adherence).
+
+Wingify anonymizes every key press by default, and you can hide all page text,
+mask fields or exclude whole pages from recordings:
+[Secure your visitors' data in session recordings](https://help.wingify.com/hc/en-us/articles/58760372362649-Secure-Your-Visitors-Data-in-Wingify-Session-Recordings).
+
+The skills tell the assistant to report patterns across many sessions, not to
+work out who a visitor is, and not to repeat personal details that appear in a
+recording.
+
 ## Safety
 
 The skills tell the assistant to create campaigns as drafts, and to ask you

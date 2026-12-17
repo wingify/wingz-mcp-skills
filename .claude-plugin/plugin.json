@@ -1,18 +1,22 @@
 {
   "name": "wingify",
   "displayName": "Wingify",
-  "version": "0.1.0",
-  "description": "Skills for the Wingify connector: create A/B tests and personalization campaigns, write variation code that works on modern sites, set metrics, launch safely, read results and manage feature flags.",
+  "version": "0.2.0",
+  "description": "Skills for the Wingify connector: create A/B tests and personalization campaigns, write variation code that works on modern sites, set metrics, launch safely, read results, heatmaps and session recordings, manage feature flags, and pull Google Analytics 4 data through connected tools.",
   "author": {
     "name": "Wingify"
   },
   "license": "Apache-2.0",
   "privacyPolicyUrl": "https://wingify.com/privacy-policy/",
+  "icon": ".claude-plugin/icon.png",
   "keywords": [
     "experimentation",
     "ab-testing",
     "personalization",
     "feature-flags",
-    "cro"
+    "cro",
+    "heatmaps",
+    "session-recordings",
+    "google-analytics"
   ]
 }

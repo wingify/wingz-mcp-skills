@@ -13,7 +13,6 @@
   "termsOfServiceUrl": "https://wingify.com/terms/",
   "supportUrl": "https://help.wingify.com/",
   "documentationUrl": "https://help.wingify.com/hc/en-us/articles/58792563478553-Configure-Wingify-Connector-in-Claude",
-  "icon": ".claude-plugin/icon.png",
   "keywords": [
     "experimentation",
     "ab-testing",

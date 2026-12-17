@@ -195,7 +195,7 @@ not flash while the new one loads:
 
 ```js
 vwo_$('#hero img').vwoAttr({
-  src: 'https://example.com/new-hero.jpg',
+  src: NEW_IMAGE_URL, // the absolute URL of the new picture
   loader: true,
   loaderConfig: { pc: '#eeeff1', sc: '#d6d8e2', as: '3s', id: 'hero-img-swap' }
 });
